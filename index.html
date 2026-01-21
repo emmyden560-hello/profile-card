@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./images/favicon.svg.png" type="image/svg+xml" />
+    <title>Profile Card 0</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <article data-testid="test-profile-card" class="profile-card">
+      <figure class="avatar-caontainer">
+        <img
+          class="Eimg"
+          src="./images/emmy.jpg"
+          alt="Profile photo of Dux"
+          data-testid="test-user-avatar"
+          width="150"
+        />
+      </figure>
+      <div class="profile-details">
+        <header>
+          <h2 data-testid="test-user-name">Emmanuel Denis</h2>
+        </header>
+        <p data-testid="test-user-bio">
+          A passionate frontend developer. Lover of clean codes, tech and sleep.
+        </p>
+        <p>
+          Current Time (ms):
+          <span id="user-time" data-testid="test-user-time"></span>
+        </p>
+        <nav
+          data-testid="test-user-social-links"
+          aria-label="Social media links"
+        >
+          <ul>
+            <li>
+              <a
+                data-testid="test-user-social-twitter"
+                href="https://twitter.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Twitter</a
+              >
+            </li>
+            <li>
+              <a
+                data-testid="test-user-social-github"
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </li>
+            <li>
+              <a
+                data-testid="test-user-social-linkedin"
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                >linkedIn</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <section>
+          <h3>Hobbies</h3>
+          <ul data-testid="test-user-hobbies">
+            <li>Coding</li>
+            <li>Sleeping</li>
+            <li>Watching movies</li>
+          </ul>
+        </section>
+        <section>
+          <h3>Dislikes</h3>
+          <ul data-testid="test-user-dislikes">
+            <li>Stress</li>
+            <li>Messy code</li>
+            <li>Over-detailed Projects</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+    <script src="script.js"></script>
+  </body>
+</html>
